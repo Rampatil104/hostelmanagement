@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Output Methods</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #eaf4ff;
+            text-align: center;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container{
+            width: 50%;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        h1{
+            color: #1565c0;
+        }
+
+        .box{
+            background: #f5f9ff;
+            border: 2px solid #90caf9;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        button{
+            background: #1565c0;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover{
+            background: #0d47a1;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>JavaScript Output Methods</h1>
+
+    <div class="box">
+        <h2>alert()</h2>
+        <p>Shows popup message to user.</p>
+        <button onclick="showAlert()">Show Alert</button>
+    </div>
+
+    <div class="box">
+        <h2>console.log()</h2>
+        <p>Check browser console using F12.</p>
+        <button onclick="showConsole()">Show Console Log</button>
+    </div>
+
+    <div class="box">
+        <h2>document.write()</h2>
+        <p>Writes directly on webpage.</p>
+        <button onclick="showWrite()">Use Document Write</button>
+    </div>
+
+    <div class="box">
+        <h2>innerHTML</h2>
+        <p id="innerBox">Original Text</p>
+        <button onclick="showInner()">Change Using innerHTML</button>
+    </div>
+
+    <div class="box">
+        <h2>textContent</h2>
+        <p id="textBox">Original Text</p>
+        <button onclick="showText()">Change Using textContent</button>
+    </div>
+
+</div>
+
+<script>
+
+function showAlert()
+{
+    alert("Welcome to JavaScript!");
+}
+
+function showConsole()
+{
+    console.log("Hello from console.log()");
+}
+
+function showWrite()
+{
+    document.write("<h1>Welcome using document.write()</h1>");
+}
+
+function showInner()
+{
+    document.getElementById("innerBox").innerHTML =
+    "<b>Hello using innerHTML</b>";
+}
+
+function showText()
+{
+    document.getElementById("textBox").textContent =
+    "Hello using textContent";
+}
+
+</script>
+
+</body>
+</html>
